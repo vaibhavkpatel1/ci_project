@@ -1,0 +1,32 @@
+name: rag-evals
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+      - name: Start Ollama and pull the model
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          (ollama serve > ollama.log 2>&1 &)
+          sleep 5
+          ollama pull qwen2.5:1.5b
+      - name: Run the system on the golden set
+        run: python run_evals.py
+      - name: Regression tests (a failure here blocks the merge)
+        run: pytest -q tests/test_regression.py
+      - name: Keep the outputs for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-outputs
+          path: evals/outputs.json
