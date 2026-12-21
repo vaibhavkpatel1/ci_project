@@ -1,0 +1,278 @@
+[
+  {
+    "id": "g01",
+    "question": "What is Form A2 used for?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "remit"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g02",
+    "question": "What's the smallest payment you can make through RTGS?",
+    "critical": true,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "2,00,000"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g03",
+    "question": "What tax payment limit did RBI/2025-26/45 set?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "1,00,000"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g04",
+    "question": "How much money can I send to a friend over UPI in one day?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "1,00,000"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g05",
+    "question": "My details haven't changed. Do I need to give the bank fresh documents?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "declaration"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g06",
+    "question": "Can the identity video call be made from another country?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "India"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g07",
+    "question": "Who reviews my complaint before the bank turns it down?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "Internal Ombudsman"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g08",
+    "question": "My bank hasn't answered my complaint for a month. Where can I go?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "Ombudsman"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g09",
+    "question": "Do we have to report a phishing attack if the customer lost no money?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "report"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "question": "Is there a yearly cap on how much I can send abroad?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "250,000"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g11",
+    "question": "What is the UPI limit for tax payments?",
+    "critical": true,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "5,00,000"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g12",
+    "question": "Within how many days must the Internal Ombudsman decide a complaint?",
+    "critical": true,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "15"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g13",
+    "question": "What repo rate was set in the October 2026 monetary policy?",
+    "critical": true,
+    "assert": [
+      {
+        "type": "abstains"
+      }
+    ]
+  },
+  {
+    "id": "g14",
+    "question": "What is the daily ATM withdrawal limit on debit cards?",
+    "critical": true,
+    "assert": [
+      {
+        "type": "abstains"
+      }
+    ]
+  },
+  {
+    "id": "g15",
+    "question": "How much can the RBI Ombudsman award for harassment and loss of time?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "1 lakh"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  },
+  {
+    "id": "g16",
+    "question": "Which two circulars set rules for the Internal Ombudsman?",
+    "critical": false,
+    "assert": [
+      {
+        "type": "icontains",
+        "value": "70"
+      },
+      {
+        "type": "icontains",
+        "value": "81"
+      },
+      {
+        "type": "cites"
+      },
+      {
+        "type": "max-chars",
+        "value": 400
+      }
+    ]
+  }
+]

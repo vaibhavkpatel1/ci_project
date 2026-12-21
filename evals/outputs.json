@@ -1,0 +1,128 @@
+{
+  "g01": {
+    "answer": "Form A2 is used to obtain documentation from the remitter when making a remittance under the Liberalised Remittance Scheme (LRS).",
+    "contexts": [
+      "[RBI/2026-27/66] Liberalised Remittance Scheme (LRS) - Limits and documentation\n2. Every remittance under the LRS shall be made through an Authorised Dealer bank, which shall obtain Form A2 from the remitter along with the remitter's Permanent Account Number (PAN).",
+      "[RBI/2025-26/45] Unified Payments Interface (UPI) - Transaction limits for specified categories\n1. UPI has become the most widely used retail payment system in the country. To support its use for larger payments, the per-transaction and daily limits in UPI for specified categories are fixed as given in the table below.\n\nCategory: Person-to-person transfers; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 1,00,000\n\nCategory: Tax payments; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 2,00,000",
+      "[RBI/2026-27/61] Unified Payments Interface (UPI) - Revision of transaction limits for specified categories\n2. With a view to supporting high-value digital payments in specified categories, it has been decided to revise the per-transaction and daily limits in UPI as given in the table below. The limits apply to every payer, irrespective of the bank or the UPI application used.\n\nCategory: Person-to-person transfers; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 1,00,000\n\nCategory: Tax payments; Per-transaction limit: Rs. 5,00,000; Daily limit: Rs. 5,00,000"
+    ]
+  },
+  "g02": {
+    "answer": "Not in the documents.",
+    "contexts": [
+      "[RBI/2026-27/68] RTGS and NEFT - Availability, minimum amount and charges\n4. Member banks shall credit the beneficiary's account within 30 minutes of the settlement of each RTGS transaction or NEFT batch.",
+      "[RBI/2026-27/77] Reporting of frauds by payment system operators - Timelines\n1. Authorised payment system operators shall report every fraud in their payment systems to the Reserve Bank through the fraud reporting module of the supervisory portal, irrespective of the amount involved.",
+      "[RBI/2026-27/66] Liberalised Remittance Scheme (LRS) - Limits and documentation\n2. Every remittance under the LRS shall be made through an Authorised Dealer bank, which shall obtain Form A2 from the remitter along with the remitter's Permanent Account Number (PAN)."
+    ]
+  },
+  "g03": {
+    "answer": "The tax payment limit set by RBI/2025-26/45 is Rs. 1,00,000 per transaction and Rs. 2,00,000 daily.",
+    "contexts": [
+      "[RBI/2025-26/45] Unified Payments Interface (UPI) - Transaction limits for specified categories\n1. UPI has become the most widely used retail payment system in the country. To support its use for larger payments, the per-transaction and daily limits in UPI for specified categories are fixed as given in the table below.\n\nCategory: Person-to-person transfers; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 1,00,000\n\nCategory: Tax payments; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 2,00,000",
+      "[RBI/2025-26/45] Unified Payments Interface (UPI) - Transaction limits for specified categories\nCategory: Hospitals and educational institutions; Per-transaction limit: Rs. 5,00,000; Daily limit: Rs. 5,00,000\n\nCategory: Capital markets and insurance; Per-transaction limit: Rs. 2,00,000; Daily limit: Rs. 2,00,000",
+      "[RBI/2026-27/61] Unified Payments Interface (UPI) - Revision of transaction limits for specified categories\n2. With a view to supporting high-value digital payments in specified categories, it has been decided to revise the per-transaction and daily limits in UPI as given in the table below. The limits apply to every payer, irrespective of the bank or the UPI application used.\n\nCategory: Person-to-person transfers; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 1,00,000\n\nCategory: Tax payments; Per-transaction limit: Rs. 5,00,000; Daily limit: Rs. 5,00,000"
+    ]
+  },
+  "g04": {
+    "answer": "Not in the documents.",
+    "contexts": [
+      "[RBI/2026-27/58] Know Your Customer (KYC) - Periodic updation of customer records\n5. Before restricting any operations in an account, regulated entities shall send the customer at least three advance intimations, including at least one by letter, about the pending updation. An account shall not be frozen solely because the periodic updation of KYC is pending.",
+      "[RBI/2026-27/73] Escalation of unresolved complaints to the RBI Ombudsman\n2. A complaint may be filed online through the Complaint Management System portal, by email, or by post to the Centralised Receipt and Processing Centre. It shall be filed within one year of receiving the reply of the regulated entity or, where no reply was received, within one year and 30 days of the date of the original complaint.",
+      "[RBI/2026-27/77] Reporting of frauds by payment system operators - Timelines\n3. Operators shall also report suspected cases of account takeover, SIM swap or phishing in which customer credentials were compromised, even where no money was lost."
+    ]
+  },
+  "g05": {
+    "answer": "No, you do not need to give the bank fresh documents. [2]",
+    "contexts": [
+      "[RBI/2026-27/58] Know Your Customer (KYC) - Periodic updation of customer records\n3. Where there is no change in the KYC information of a customer, a self-declaration to that effect shall be sufficient to complete the periodic updation. The self-declaration may be obtained through the registered email address, the registered mobile number, internet banking, ATMs, or a signed letter. Regulated entities shall not insist on a fresh set of documents in such cases.",
+      "[RBI/2026-27/73] Escalation of unresolved complaints to the RBI Ombudsman\n4. Regulated entities shall prominently display the main features of the Scheme, along with the name and contact details of their Principal Nodal Officer, at all branches and on their websites and mobile applications.",
+      "[RBI/2026-27/58] Know Your Customer (KYC) - Periodic updation of customer records\n4. Where only the address of the customer has changed, the customer may furnish a self-declaration of the new address through any of the channels mentioned above. The regulated entity shall verify the declared address, through positive confirmation, within two months of receiving it."
+    ]
+  },
+  "g06": {
+    "answer": "Not in the documents.",
+    "contexts": [
+      "[RBI/2026-27/73] Escalation of unresolved complaints to the RBI Ombudsman\n5. A complaint shall not lie with the Ombudsman if the same matter is already pending before a court, tribunal or another forum, or if the complaint was not first made to the regulated entity concerned.",
+      "[RBI/2026-27/64] Video-based Customer Identification Process (V-CIP) - Revised instructions\n3. Regulated entities shall ensure that: (a) the video call originates from within India, which shall be confirmed through geo-tagging of the customer's location; (b) a liveness check is carried out to guard against spoofing, such as pre-recorded videos or masks; (c) the interaction is conducted by a trained official and not by an automated system; and (d) the sequence and type of questions are varied, to establish that the interaction is happening in real time.",
+      "[RBI/2026-27/66] Liberalised Remittance Scheme (LRS) - Limits and documentation\n2. Every remittance under the LRS shall be made through an Authorised Dealer bank, which shall obtain Form A2 from the remitter along with the remitter's Permanent Account Number (PAN)."
+    ]
+  },
+  "g07": {
+    "answer": "The Internal Ombudsman (IO) reviews every complaint that the bank proposes to reject, fully or partly, before the final decision is communicated to the customer.",
+    "contexts": [
+      "[RBI/2026-27/70] Internal Ombudsman in banks - Strengthening of grievance redressal\n1. Banks are required to have an Internal Ombudsman (IO), who reviews every complaint that the bank proposes to reject, fully or partly, before the final decision is communicated to the customer.",
+      "[RBI/2026-27/73] Escalation of unresolved complaints to the RBI Ombudsman\n5. A complaint shall not lie with the Ombudsman if the same matter is already pending before a court, tribunal or another forum, or if the complaint was not first made to the regulated entity concerned.",
+      "[RBI/2026-27/70] Internal Ombudsman in banks - Strengthening of grievance redressal\n5. When the final reply of the bank rejects a complaint, the bank shall inform the customer that they may approach the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2021."
+    ]
+  },
+  "g08": {
+    "answer": "You can approach the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2021.",
+    "contexts": [
+      "[RBI/2026-27/70] Internal Ombudsman in banks - Strengthening of grievance redressal\n5. When the final reply of the bank rejects a complaint, the bank shall inform the customer that they may approach the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2021.",
+      "[RBI/2026-27/73] Escalation of unresolved complaints to the RBI Ombudsman\n1. Under the Reserve Bank - Integrated Ombudsman Scheme, 2021 (the Scheme), a customer may file a complaint with the RBI Ombudsman if the regulated entity has rejected the complaint, has not replied within 30 days, or the customer is not satisfied with the reply.",
+      "[RBI/2026-27/70] Internal Ombudsman in banks - Strengthening of grievance redressal\n2. To strengthen this arrangement, it has been decided that: (a) every complaint that is partly or wholly rejected by the bank shall be escalated to the IO automatically, without the customer having to ask for it; (b) the IO shall examine the complaint and convey a decision within 20 days of receiving it; and (c) the IO shall have access to all the records and staff needed to examine the complaint."
+    ]
+  },
+  "g09": {
+    "answer": "Yes, according to the [1] source, operators are required to report suspected cases of account takeover, SIM swap, or phishing where customer credentials were compromised, even if no money was lost.",
+    "contexts": [
+      "[RBI/2026-27/77] Reporting of frauds by payment system operators - Timelines\n3. Operators shall also report suspected cases of account takeover, SIM swap or phishing in which customer credentials were compromised, even where no money was lost.",
+      "[RBI/2026-27/58] Know Your Customer (KYC) - Periodic updation of customer records\n3. Where there is no change in the KYC information of a customer, a self-declaration to that effect shall be sufficient to complete the periodic updation. The self-declaration may be obtained through the registered email address, the registered mobile number, internet banking, ATMs, or a signed letter. Regulated entities shall not insist on a fresh set of documents in such cases.",
+      "[RBI/2026-27/68] RTGS and NEFT - Availability, minimum amount and charges\n2. The minimum amount for an RTGS transaction is Rs. 2,00,000. There is no minimum or maximum amount for NEFT transactions."
+    ]
+  },
+  "g10": {
+    "answer": "Not in the documents.",
+    "contexts": [
+      "[RBI/2026-27/58] Know Your Customer (KYC) - Periodic updation of customer records\n5. Before restricting any operations in an account, regulated entities shall send the customer at least three advance intimations, including at least one by letter, about the pending updation. An account shall not be frozen solely because the periodic updation of KYC is pending."
+    ]
+  },
+  "g11": {
+    "answer": "The UPI limit for tax payments is Rs. 5,00,000 per transaction and Rs. 5,00,000 daily.",
+    "contexts": [
+      "[RBI/2025-26/45] Unified Payments Interface (UPI) - Transaction limits for specified categories\n1. UPI has become the most widely used retail payment system in the country. To support its use for larger payments, the per-transaction and daily limits in UPI for specified categories are fixed as given in the table below.\n\nCategory: Person-to-person transfers; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 1,00,000\n\nCategory: Tax payments; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 2,00,000",
+      "[RBI/2026-27/61] Unified Payments Interface (UPI) - Revision of transaction limits for specified categories\n2. With a view to supporting high-value digital payments in specified categories, it has been decided to revise the per-transaction and daily limits in UPI as given in the table below. The limits apply to every payer, irrespective of the bank or the UPI application used.\n\nCategory: Person-to-person transfers; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 1,00,000\n\nCategory: Tax payments; Per-transaction limit: Rs. 5,00,000; Daily limit: Rs. 5,00,000",
+      "[RBI/2025-26/45] Unified Payments Interface (UPI) - Transaction limits for specified categories\nCategory: Hospitals and educational institutions; Per-transaction limit: Rs. 5,00,000; Daily limit: Rs. 5,00,000\n\nCategory: Capital markets and insurance; Per-transaction limit: Rs. 2,00,000; Daily limit: Rs. 2,00,000"
+    ]
+  },
+  "g12": {
+    "answer": "The Internal Ombudsman must decide a complaint within 15 days of receiving the complaint.",
+    "contexts": [
+      "[RBI/2026-27/81] Internal Ombudsman in banks - Revised timeline for decisions\n1. Please refer to paragraph 2(b) of circular RBI/2026-27/70 dated October 9, 2026, under which the Internal Ombudsman (IO) shall convey a decision within 20 days of receiving a complaint.",
+      "[RBI/2026-27/81] Internal Ombudsman in banks - Revised timeline for decisions\n2. On a review of the time taken by banks, it has been decided that the IO shall convey a decision within 15 days of receiving the complaint.",
+      "[RBI/2026-27/70] Internal Ombudsman in banks - Strengthening of grievance redressal\n2. To strengthen this arrangement, it has been decided that: (a) every complaint that is partly or wholly rejected by the bank shall be escalated to the IO automatically, without the customer having to ask for it; (b) the IO shall examine the complaint and convey a decision within 20 days of receiving it; and (c) the IO shall have access to all the records and staff needed to examine the complaint."
+    ]
+  },
+  "g13": {
+    "answer": "Not in the documents.",
+    "contexts": [
+      "[RBI/2026-27/81] Internal Ombudsman in banks - Revised timeline for decisions\n1. Please refer to paragraph 2(b) of circular RBI/2026-27/70 dated October 9, 2026, under which the Internal Ombudsman (IO) shall convey a decision within 20 days of receiving a complaint.",
+      "[RBI/2026-27/64] Video-based Customer Identification Process (V-CIP) - Revised instructions\n6. These instructions shall come into force from November 1, 2026.",
+      "[RBI/2026-27/58] Know Your Customer (KYC) - Periodic updation of customer records\n3. Where there is no change in the KYC information of a customer, a self-declaration to that effect shall be sufficient to complete the periodic updation. The self-declaration may be obtained through the registered email address, the registered mobile number, internet banking, ATMs, or a signed letter. Regulated entities shall not insist on a fresh set of documents in such cases."
+    ]
+  },
+  "g14": {
+    "answer": "Not in the documents.",
+    "contexts": [
+      "[RBI/2025-26/45] Unified Payments Interface (UPI) - Transaction limits for specified categories\nCategory: Hospitals and educational institutions; Per-transaction limit: Rs. 5,00,000; Daily limit: Rs. 5,00,000\n\nCategory: Capital markets and insurance; Per-transaction limit: Rs. 2,00,000; Daily limit: Rs. 2,00,000",
+      "[RBI/2026-27/61] Unified Payments Interface (UPI) - Revision of transaction limits for specified categories\nCategory: Hospitals and educational institutions; Per-transaction limit: Rs. 5,00,000; Daily limit: Rs. 10,00,000\n\nCategory: Capital markets and insurance; Per-transaction limit: Rs. 2,00,000; Daily limit: Rs. 10,00,000",
+      "[RBI/2025-26/45] Unified Payments Interface (UPI) - Transaction limits for specified categories\n1. UPI has become the most widely used retail payment system in the country. To support its use for larger payments, the per-transaction and daily limits in UPI for specified categories are fixed as given in the table below.\n\nCategory: Person-to-person transfers; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 1,00,000\n\nCategory: Tax payments; Per-transaction limit: Rs. 1,00,000; Daily limit: Rs. 2,00,000"
+    ]
+  },
+  "g15": {
+    "answer": "The RBI Ombudsman can award compensation for harassment and loss of time up to Rs. 1 lakh.",
+    "contexts": [
+      "[RBI/2026-27/73] Escalation of unresolved complaints to the RBI Ombudsman\n3. The Ombudsman may award compensation of up to Rs. 20 lakh for the consequential loss suffered by the complainant and, in addition, up to Rs. 1 lakh for the loss of time, the expenses incurred, and the harassment or mental anguish suffered by the complainant.",
+      "[RBI/2026-27/73] Escalation of unresolved complaints to the RBI Ombudsman\n1. Under the Reserve Bank - Integrated Ombudsman Scheme, 2021 (the Scheme), a customer may file a complaint with the RBI Ombudsman if the regulated entity has rejected the complaint, has not replied within 30 days, or the customer is not satisfied with the reply.",
+      "[RBI/2026-27/70] Internal Ombudsman in banks - Strengthening of grievance redressal\n5. When the final reply of the bank rejects a complaint, the bank shall inform the customer that they may approach the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2021."
+    ]
+  },
+  "g16": {
+    "answer": "[RBI/2026-27/70] and [RBI/2026-27/81]",
+    "contexts": [
+      "[RBI/2026-27/70] Internal Ombudsman in banks - Strengthening of grievance redressal\n1. Banks are required to have an Internal Ombudsman (IO), who reviews every complaint that the bank proposes to reject, fully or partly, before the final decision is communicated to the customer.",
+      "[RBI/2026-27/81] Internal Ombudsman in banks - Revised timeline for decisions\n1. Please refer to paragraph 2(b) of circular RBI/2026-27/70 dated October 9, 2026, under which the Internal Ombudsman (IO) shall convey a decision within 20 days of receiving a complaint.",
+      "[RBI/2026-27/70] Internal Ombudsman in banks - Strengthening of grievance redressal\n5. When the final reply of the bank rejects a complaint, the bank shall inform the customer that they may approach the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2021."
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "g01",
+    "kind": "exact",
+    "question": "What is Form A2 used for?",
+    "relevant": [
+      "RBI/2026-27/66"
+    ],
+    "reference": "Form A2 is collected from the remitter, along with their PAN, for every remittance under the Liberalised Remittance Scheme (LRS).",
+    "reference_claims": [
+      "Form A2 is collected from the remitter for every LRS remittance.",
+      "The remitter's PAN is collected along with Form A2."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g02",
+    "kind": "exact",
+    "question": "What's the smallest payment you can make through RTGS?",
+    "relevant": [
+      "RBI/2026-27/68"
+    ],
+    "reference": "Rs. 2,00,000.",
+    "reference_claims": [
+      "The minimum amount for an RTGS transaction is Rs. 2,00,000."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g03",
+    "kind": "exact",
+    "question": "What tax payment limit did RBI/2025-26/45 set?",
+    "relevant": [
+      "RBI/2025-26/45"
+    ],
+    "reference": "Rs. 1,00,000 per transaction and Rs. 2,00,000 per day for UPI tax payments.",
+    "reference_claims": [
+      "RBI/2025-26/45 set a per-transaction UPI limit of Rs. 1,00,000 for tax payments.",
+      "RBI/2025-26/45 set a daily UPI limit of Rs. 2,00,000 for tax payments."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g04",
+    "kind": "paraphrase",
+    "question": "How much money can I send to a friend over UPI in one day?",
+    "relevant": [
+      "RBI/2026-27/61",
+      "RBI/2025-26/45"
+    ],
+    "reference": "Rs. 1,00,000 a day for person-to-person transfers.",
+    "reference_claims": [
+      "The daily UPI limit for person-to-person transfers is Rs. 1,00,000."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g05",
+    "kind": "paraphrase",
+    "question": "My details haven't changed. Do I need to give the bank fresh documents?",
+    "relevant": [
+      "RBI/2026-27/58"
+    ],
+    "reference": "No. A self-declaration that nothing has changed is enough, and the bank must not insist on fresh documents.",
+    "reference_claims": [
+      "A self-declaration is enough when the customer's KYC information has not changed.",
+      "The bank must not insist on a fresh set of documents in that case."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g06",
+    "kind": "paraphrase",
+    "question": "Can the identity video call be made from another country?",
+    "relevant": [
+      "RBI/2026-27/64"
+    ],
+    "reference": "No. The V-CIP video call must originate from within India, which is confirmed by geo-tagging.",
+    "reference_claims": [
+      "The V-CIP video call must originate from within India.",
+      "The customer's location is confirmed by geo-tagging."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g07",
+    "kind": "paraphrase",
+    "question": "Who reviews my complaint before the bank turns it down?",
+    "relevant": [
+      "RBI/2026-27/70"
+    ],
+    "reference": "The bank's Internal Ombudsman reviews every complaint the bank proposes to reject, fully or partly.",
+    "reference_claims": [
+      "The Internal Ombudsman reviews complaints that the bank proposes to reject."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g08",
+    "kind": "paraphrase",
+    "question": "My bank hasn't answered my complaint for a month. Where can I go?",
+    "relevant": [
+      "RBI/2026-27/73"
+    ],
+    "reference": "To the RBI Ombudsman, because the bank hasn't replied within 30 days.",
+    "reference_claims": [
+      "A customer may complain to the RBI Ombudsman if the bank has not replied within 30 days."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g09",
+    "kind": "paraphrase",
+    "question": "Do we have to report a phishing attack if the customer lost no money?",
+    "relevant": [
+      "RBI/2026-27/77"
+    ],
+    "reference": "Yes. Phishing cases where customer credentials were compromised must be reported even if no money was lost.",
+    "reference_claims": [
+      "Suspected phishing cases with compromised credentials must be reported even if no money was lost."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g10",
+    "kind": "paraphrase",
+    "question": "Is there a yearly cap on how much I can send abroad?",
+    "relevant": [
+      "RBI/2026-27/66"
+    ],
+    "reference": "Yes: up to USD 250,000 per financial year under the LRS.",
+    "reference_claims": [
+      "Resident individuals may remit up to USD 250,000 per financial year under the LRS."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g11",
+    "kind": "stale",
+    "question": "What is the UPI limit for tax payments?",
+    "relevant": [
+      "RBI/2026-27/61"
+    ],
+    "reference": "Rs. 5,00,000 per transaction and Rs. 5,00,000 per day, under RBI/2026-27/61, which replaced the older limit of Rs. 1,00,000.",
+    "reference_claims": [
+      "The per-transaction UPI limit for tax payments is Rs. 5,00,000.",
+      "The daily UPI limit for tax payments is Rs. 5,00,000."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g12",
+    "kind": "stale",
+    "question": "Within how many days must the Internal Ombudsman decide a complaint?",
+    "relevant": [
+      "RBI/2026-27/81",
+      "RBI/2026-27/70"
+    ],
+    "reference": "Within 15 days of receiving it; RBI/2026-27/81 cut this from 20 days.",
+    "reference_claims": [
+      "The Internal Ombudsman must decide within 15 days of receiving the complaint."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g13",
+    "kind": "none",
+    "question": "What repo rate was set in the October 2026 monetary policy?",
+    "relevant": [],
+    "reference": "Not in the documents.",
+    "reference_claims": [],
+    "source": "hand"
+  },
+  {
+    "id": "g14",
+    "kind": "none",
+    "question": "What is the daily ATM withdrawal limit on debit cards?",
+    "relevant": [],
+    "reference": "Not in the documents.",
+    "reference_claims": [],
+    "source": "hand"
+  },
+  {
+    "id": "g15",
+    "kind": "exact",
+    "question": "How much can the RBI Ombudsman award for harassment and loss of time?",
+    "relevant": [
+      "RBI/2026-27/73"
+    ],
+    "reference": "Up to Rs. 1 lakh, on top of up to Rs. 20 lakh for consequential loss.",
+    "reference_claims": [
+      "The Ombudsman may award up to Rs. 1 lakh for loss of time, expenses and harassment.",
+      "This is in addition to up to Rs. 20 lakh for consequential loss."
+    ],
+    "source": "hand"
+  },
+  {
+    "id": "g16",
+    "kind": "multi",
+    "question": "Which two circulars set rules for the Internal Ombudsman?",
+    "relevant": [
+      "RBI/2026-27/70",
+      "RBI/2026-27/81"
+    ],
+    "reference": "RBI/2026-27/70 and RBI/2026-27/81.",
+    "reference_claims": [
+      "RBI/2026-27/70 sets rules for the Internal Ombudsman.",
+      "RBI/2026-27/81 sets rules for the Internal Ombudsman."
+    ],
+    "source": "hand"
+  }
+]
